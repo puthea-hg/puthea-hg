@@ -154,10 +154,6 @@ goal:       "SWE / AI / Cybersecurity & open-source collaboration"
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=puthea-hg&bg_color=0f172a&color=94a3b8&line=38bdf8&point=f8fafc&area=true&area_color=1e293b&hide_border=true" width="100%" alt="Puthea's GitHub Activity Graph" />
-</div>
-
 ---
 
 <div align="center">
