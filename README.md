@@ -77,7 +77,6 @@ goal:       "SWE / AI / Cybersecurity & open-source collaboration"
       <p>Containerized Python bot & Mini App on a Linux VPS behind <b>Caddy</b> and <b>Cloudflare Tunnels</b> with real-time Google Sheets sync and automated Khmer DOCX/PDF exports.</p>
       <ul>
         <li>Conditional intake logic, quota & waitlist management</li>
-        <li>Organization-owned; source code kept private</li>
       </ul>
       <p><sub><code>Python</code> <code>Docker</code> <code>Linux</code> <code>Caddy</code> <code>Cloudflare</code> <code>Sheets API</code></sub></p>
     </td>
