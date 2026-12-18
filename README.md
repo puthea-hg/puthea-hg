@@ -44,4 +44,4 @@ Building reliable applications, automated workflows, and self-hosted Linux infra
 
 ### GitHub Stats
 
-![Heng Puthea's GitHub Stats](https://github-readme-stats.vercel.app/api?username=puthea-hg&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=puthea-hg&theme=tokyonight&hide_border=true)
