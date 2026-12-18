@@ -95,17 +95,12 @@ goal:       "SWE / AI / Cybersecurity & open-source collaboration"
       <p><sub><code>Telegram</code> <code>Open Data</code> <code>GIS/Routing</code></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h4>Property Management App</h4>
-      <p>Web app managing 22 rental rooms & 3 garages—automating monthly electricity and water meter billing, tenant records, and printable dual-copy invoices.</p>
-      <p><sub><code>Python</code> <code>Flask</code> <code>SQLite</code></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h4>AUPP × FHSU Course Planner</h4>
       <p>Architecture for an academic course & schedule recommendation web app tailored to dual-degree audit requirements.</p>
       <p><sub><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></sub></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>Homelab & Smart Home</h4>
       <p>Self-hosted <b>Proxmox VE</b> & Ubuntu server running Nextcloud (Redis + 2FA), Caddy, Cloudflare Tunnels (Zero Trust), and Home Assistant via Docker.</p>
